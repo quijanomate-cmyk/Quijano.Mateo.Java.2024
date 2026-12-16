@@ -194,7 +194,20 @@ public class ControladorProductos {
                 mostrarMensaje(Alert.AlertType.ERROR, "Ya existe un producto con ese código.");
                 return;
             }
+            
+            // Seleccionar el estado del producto
+            ChoiceDialog<EstadoProducto> selectorEstado = new ChoiceDialog<>(seleccionado.getEstado(), EstadoProducto.values());
 
+            selectorEstado.setTitle("Modificar estado");
+            selectorEstado.setHeaderText("Seleccionar el estado del producto");
+            selectorEstado.setContentText("Estado:");
+
+            EstadoProducto estadoSeleccionado = selectorEstado.showAndWait().orElse(null);
+
+            if (estadoSeleccionado == null) {
+                return;
+            }
+            
             Producto actualizado = null;
 
             // Crear nuevamente el objeto según su categoría
@@ -219,7 +232,9 @@ public class ControladorProductos {
 
                 actualizado = new Limpieza(codigo, nombre, precio, stock, contenido, superficie);
             }
-
+            
+            // Aplica el estado seleccionado
+            actualizado.cambiarEstado(estadoSeleccionado);
             // Modificar el producto dentro del gestor
             boolean modificado = gestion.modificar(seleccionado.getCodigo(), actualizado);
 
