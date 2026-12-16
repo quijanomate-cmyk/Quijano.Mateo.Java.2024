@@ -4,7 +4,9 @@
 
 - **Nombre:** Mateo
 - **Apellido:** Quijano
+- **Edad:** 19
 - **Carrera:** Tecnicatura en Programación
+- **Año de la Carrera:** 1ro
 - **Año:** 2026
 
 ## Resumen del proyecto
