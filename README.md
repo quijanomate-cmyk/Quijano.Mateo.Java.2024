@@ -27,3 +27,7 @@ El sistema permite administrar diferentes tipos de productos, como alimentos, pr
 ### Interfaz principal
 
 ![Interfaz principal](Ventana_Proyecto.png)
+
+## Diagrama de clases UML
+
+![Diagrama de clases UML](UML-Final.png)
