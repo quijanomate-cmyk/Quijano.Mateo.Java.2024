@@ -1,0 +1,41 @@
+====================================
+       REPORTE DE PRODUCTOS
+====================================
+Cantidad de productos: 4
+
+Codigo: 1
+Nombre: papas
+Categoria: Alimento
+Precio: $20.0
+Stock: 250
+Estado: DISPONIBLE
+Dias para vencer: 5
+Requiere refrigeracion: false
+------------------------------------
+Codigo: 2
+Nombre: Ventilador
+Categoria: Tecnologico
+Precio: $2500.0
+Stock: 10
+Estado: DISPONIBLE
+Consumo: 10.0
+Garantia: 12 meses
+------------------------------------
+Codigo: 3
+Nombre: detergente
+Categoria: Limpieza
+Precio: $300.0
+Stock: 50
+Estado: DISPONIBLE
+Contenido: 500.0 ml
+Tipo de superficie: grasoso
+------------------------------------
+Codigo: 4
+Nombre: hamburgersa
+Categoria: Alimento
+Precio: $300.0
+Stock: 100
+Estado: DISPONIBLE
+Dias para vencer: 1
+Requiere refrigeracion: false
+------------------------------------

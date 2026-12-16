@@ -1,0 +1,42 @@
+[
+  {
+    "tipo": "Alimento",
+    "codigo": 1,
+    "nombre": "papas",
+    "precio": 20.0,
+    "stock": 250,
+    "estado": "DISPONIBLE",
+    "diasParaVencer": 5,
+    "requiereRefrigeracion": false
+  },
+  {
+    "tipo": "Tecnologico",
+    "codigo": 2,
+    "nombre": "Ventilador",
+    "precio": 2500.0,
+    "stock": 10,
+    "estado": "DISPONIBLE",
+    "consumo": 10.0,
+    "garantiaMeses": 12
+  },
+  {
+    "tipo": "Limpieza",
+    "codigo": 3,
+    "nombre": "detergente",
+    "precio": 300.0,
+    "stock": 50,
+    "estado": "DISPONIBLE",
+    "contenidoMl": 500.0,
+    "tipoSuperficie": "grasoso"
+  },
+  {
+    "tipo": "Alimento",
+    "codigo": 4,
+    "nombre": "hamburgersa",
+    "precio": 300.0,
+    "stock": 100,
+    "estado": "DISPONIBLE",
+    "diasParaVencer": 1,
+    "requiereRefrigeracion": false
+  }
+]

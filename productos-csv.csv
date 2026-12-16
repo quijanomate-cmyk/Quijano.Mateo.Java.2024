@@ -1,0 +1,5 @@
+tipo;codigo;nombre;precio;stock;estado;diasParaVencer;requiereRefrigeracion;consumo;garantiaMeses;contenidoMl;tipoSuperficie
+Alimento;1;papas;20.0;250;DISPONIBLE;5;false;;;;
+Tecnologico;2;Ventilador;2500.0;10;DISPONIBLE;;;10.0;12;;
+Limpieza;3;detergente;300.0;50;DISPONIBLE;;;;;500.0;grasoso
+Alimento;4;hamburgersa;300.0;100;DISPONIBLE;1;false;;;;

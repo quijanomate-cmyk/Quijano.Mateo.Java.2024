@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="1000.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controlador.ControladorProductos">
+   <children>
+      <Label alignment="CENTER" prefHeight="38.0" prefWidth="194.0" text="Gestion de Productos">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <HBox prefHeight="100.0" prefWidth="200.0" spacing="10.0">
+         <children>
+            <Label text="Codigo:" />
+            <TextField fx:id="txtCodigo" promptText="Ingrese el codigo" />
+         </children>
+      </HBox>
+      <HBox prefHeight="100.0" prefWidth="200.0" spacing="10.0">
+         <children>
+            <Label text="Nombre:" />
+            <TextField fx:id="txtNombre" promptText="Ingrese el nombre" />
+         </children>
+      </HBox>
+      <HBox prefHeight="100.0" prefWidth="200.0" spacing="10.0">
+         <children>
+            <Label text="Precio:" />
+            <TextField fx:id="txtPrecio" promptText="Ingrese el precio" />
+         </children>
+      </HBox>
+      <HBox prefHeight="100.0" prefWidth="200.0" spacing="10.0">
+         <children>
+            <Label text="Stock:" />
+            <TextField fx:id="txtStock" promptText="Ingrese el stock" />
+         </children>
+      </HBox>
+      <HBox prefHeight="100.0" prefWidth="200.0" spacing="10.0">
+         <children>
+            <Label text="Categoria:" />
+            <ComboBox fx:id="cmbCategoria" prefWidth="150.0" />
+         </children>
+      </HBox>
+      <HBox prefHeight="100.0" prefWidth="200.0" />
+      <VBox fx:id="vboxAtributos" prefHeight="80.0" prefWidth="100.0" />
+      <HBox prefHeight="100.0" prefWidth="200.0" spacing="10.0">
+         <children>
+            <Button fx:id="btnAgregar" mnemonicParsing="false" onAction="#agregarProducto" text="Agregar Producto" />
+            <Button fx:id="btnModificar" mnemonicParsing="false" onAction="#modificarProducto" text="Modificar Producto" />
+            <Button fx:id="btnEliminar" mnemonicParsing="false" onAction="#eliminarProducto" text="Eliminar Producto" />
+            <Button fx:id="btnLimpiar" mnemonicParsing="false" onAction="#limpiarCampos" text="Limpiar campos" />
+         </children>
+      </HBox>
+      <TableView fx:id="tablaProductos" prefHeight="200.0" prefWidth="200.0">
+        <columns>
+          <TableColumn fx:id="colCodigo" prefWidth="75.0" text="Codigo" />
+          <TableColumn fx:id="colNombre" prefWidth="75.0" text="Nombre" />
+            <TableColumn fx:id="colPrecio" prefWidth="75.0" text="Precio" />
+            <TableColumn fx:id="colStock" prefWidth="75.0" text="Stock" />
+            <TableColumn fx:id="colCategoria" prefWidth="75.0" text="Categoria" />
+            <TableColumn fx:id="colDiasParaVencer" prefWidth="110.0" text="Dias para Vencer" />
+            <TableColumn fx:id="colRefrigeracion" prefWidth="91.0" text="Refrigeracion" />
+            <TableColumn fx:id="colConsumo" prefWidth="77.0" text="Consumo" />
+            <TableColumn fx:id="colGarantiaMeses" minWidth="0.0" prefWidth="113.0" text="Garantia (meses)" />
+            <TableColumn fx:id="colContenidoMl" minWidth="0.0" prefWidth="97.0" text="Contenido (ml)" />
+            <TableColumn fx:id="colTipoSuperficie" minWidth="0.0" prefWidth="107.0" text="Tipo Superficie" />
+        </columns>
+      </TableView>
+      <HBox prefHeight="100.0" prefWidth="200.0" spacing="10.0">
+         <children>
+            <Label text="Filtrar por Categoria:" />
+            <ComboBox fx:id="cmbFiltroCategoria" prefWidth="150.0" />
+         </children>
+      </HBox>
+      <HBox prefHeight="100.0" prefWidth="200.0" spacing="10.0">
+         <children>
+            <Label text="Ordenar por:" />
+            <ComboBox fx:id="cmbOrdenamiento" prefWidth="150.0" />
+         </children>
+      </HBox>
+      <HBox prefHeight="100.0" prefWidth="200.0">
+         <children>
+            <Button fx:id="btnGuardarBIN" mnemonicParsing="false" onAction="#guardarBIN" text="Guardar DAT" />
+            <Button fx:id="btnCargarBIN" mnemonicParsing="false" onAction="#cargarBIN" text="Cargar DAT" />
+            <Button fx:id="btnGuardarCSV" mnemonicParsing="false" onAction="#guardarCSV" text="Guardar CSV" />
+            <Button fx:id="btnCargarCSV" mnemonicParsing="false" onAction="#cargarCSV" text="Cargar CSV" />
+            <Button fx:id="btnGuardarJSON" mnemonicParsing="false" onAction="#guardarJSON" text="Guardar JSON" />
+            <Button fx:id="btnCargarJSON" mnemonicParsing="false" onAction="#cargarJSON" text="Cargar JSON" />
+            <Button fx:id="btnExportarTXT" mnemonicParsing="false" onAction="#exportarTXT" text="Exportar TXT" />
+         </children>
+      </HBox>
+   </children>
+</VBox>
