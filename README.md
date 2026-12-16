@@ -31,3 +31,12 @@ El sistema permite administrar diferentes tipos de productos, como alimentos, pr
 ## Diagrama de clases UML
 
 ![Diagrama de clases UML](UML-Final.png)
+
+## Archivos generados
+
+El sistema permite guardar y exportar los productos utilizando diferentes formatos:
+
+- **Archivo binario (.dat):** [Ver productos-dat.dat](productos-dat.dat)
+- **Archivo CSV:** [Ver productos-csv.csv](productos-csv.csv)
+- **Archivo JSON:** [Ver productos-json.json](productos-json.json)
+- **Archivo TXT:** [Ver productos-txt.txt](productos-txt.txt)
