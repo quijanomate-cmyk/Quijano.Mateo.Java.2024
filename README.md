@@ -2,12 +2,7 @@
 
 ## Sobre mí
 
-- **Nombre:** Mateo
-- **Apellido:** Quijano
-- **Edad:** 19
-- **Carrera:** Tecnicatura en Programación
-- **Año de la Carrera:** 1ro
-- **Año:** 2026
+Soy Mateo Quijano, tengo 19 años, estoy cursando el primer año la carrera "Tecnicatura en Programación".
 
 ## Resumen del proyecto
 
